@@ -1,6 +1,5 @@
 ﻿using AutoMapper;
 using HadisBLL.ApiResluts;
-using HadisBLL.ApiResluts;
 using HadisBLL.Dto;
 using HadisBLL.Interfaces;
 using HadisDAL.Models;
